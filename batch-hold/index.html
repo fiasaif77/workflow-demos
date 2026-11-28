@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Hold affected inventory, reroute orders from clean stock, and recover the shipping queue when replacement units arrive.">
+  <link rel="canonical" href="https://fareehasaif.com/batch-hold/">
+  <title>That batch can’t ship. · Fareeha Saif</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/demo-polish.css">
+  <link rel="stylesheet" href="../assets/operations-demo.css">
+  <script type="module" src="../assets/operations-demo.js"></script>
+</head>
+<body class="demo-page operations-page" data-workflow="batch">
+  <a class="demo-skip" href="#main">Skip to the demo</a>
+  <header class="demo-masthead">
+    <div class="demo-masthead-inner">
+      <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+      <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+    </div>
+  </header>
+  <main class="operations-wrap" id="main">
+    <header class="operations-hero">
+      <div class="operations-intro">
+        <p class="operations-kicker">Warehouse operations</p>
+        <h1>That batch<br><em>can’t ship.</em></h1>
+        <p class="operations-lede">A supplier flags a defect while orders are being packed. Stop the affected stock and see which orders can still go out.</p>
+      </div>
+      <form class="source-slip" id="hold-form">
+        <div class="source-meta"><span>Supplier quality notice</span><span>QA–042</span></div>
+        <div class="notice-title"><strong id="notice-lot">Batch M42</strong><span id="notice-label" class="lot-label">Olive totes</span></div>
+        <blockquote id="notice-copy">“The print rubs off on the olive totes in M42. Please hold that batch before dispatch.”</blockquote>
+        <div class="source-controls">
+          <label>Supplier notice
+            <select id="notice-type">
+              <option value="confirmed">M42 confirmed</option>
+              <option value="unclear">Lot tag is hard to read</option>
+            </select>
+          </label>
+          <button class="action-primary" type="submit">Process notice <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </header>
+    <section class="batch-bench" aria-labelledby="batch-title">
+      <div class="bench-heading">
+        <h2 id="batch-title">What ships now?</h2>
+        <p id="batch-status" role="status">Three orders are being picked. One has already shipped.</p>
+      </div>
+      <div class="batch-layout">
+        <section class="stock-board" aria-labelledby="stock-title">
+          <h3 id="stock-title">Stock on the shelf</h3>
+          <div class="stock-shelf">
+            <div class="stock-label"><strong>M42</strong><span id="defect-caption">12 in stock</span></div>
+            <div id="defect-stock" class="stock-units" aria-hidden="true"></div>
+          </div>
+          <div class="stock-shelf">
+            <div class="stock-label"><strong>M24</strong><span id="good-caption">1 spare unit</span></div>
+            <div id="good-stock" class="stock-units" aria-hidden="true"></div>
+          </div>
+          <button id="restock" class="action-secondary" type="button" hidden>Receive 3 replacement units <span aria-hidden="true">＋</span></button>
+        </section>
+        <section class="order-board" aria-labelledby="orders-title">
+          <h3 id="orders-title">Shipping queue</h3>
+          <ul id="order-list" class="order-list"></ul>
+        </section>
+      </div>
+      <div class="review-note" id="batch-note" hidden></div>
+      <noscript><p>Enable JavaScript to run the sample workflow.</p></noscript>
+    </section>
+    <footer class="operations-footer">
+      <p>Browser simulation · Fictional orders and inventory</p>
+      <a href="../supplier-plan/">Next demo · Supplier planning <span aria-hidden="true">→</span></a>
+    </footer>
+  </main>
+</body>
+</html>

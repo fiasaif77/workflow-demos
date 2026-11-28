@@ -1,0 +1,60 @@
+<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The day just changed. · Fareeha Saif</title><link rel="stylesheet" href="../assets/demo-base.css"><link rel="stylesheet" href="../assets/workbench.css"><link rel="stylesheet" href="../assets/lab.css"><meta name="description" content="Replan a synthetic service day around skills, parts, availability and human approval."><link rel="canonical" href="https://fareehasaif.com/dispatch/"><meta property="og:title" content="The day just changed. · Fareeha Saif"><meta property="og:description" content="Replan a synthetic service day around skills, parts, availability and human approval."><meta property="og:url" content="https://fareehasaif.com/dispatch/"><meta property="og:type" content="website"><meta property="og:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1122"><meta property="og:image:height" content="1402"><meta property="og:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The day just changed. · Fareeha Saif"><meta name="twitter:description" content="Replan a synthetic service day around skills, parts, availability and human approval."><meta name="twitter:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta name="twitter:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../assets/production-inline.css"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/demo-polish.css?v=4">
+<link rel="stylesheet" href="../assets/dispatch.css">
+<script type="module" src="../assets/dispatch.js?v=3"></script>
+</head><body class="demo-page dispatch-page"><a class="sr-only demo-skip" href="#main">Skip to main content</a>
+<header class="demo-masthead">
+  <div class="demo-masthead-inner">
+    <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+    <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+  </div>
+</header>
+<section class="lab-intro" aria-labelledby="demo-title">
+  <div class="lab-shell demo-lab-intro">
+    <div>
+      <p class="lab-kicker">Field service dispatch</p>
+      <h1 class="lab-title" id="demo-title">The day just<br><em>changed.</em></h1>
+      <p class="lab-lede">Musa calls out and a filter is delayed. Replan the day around skills, parts and appointment windows, then see what the team would tell customers.</p>
+      <a class="demo-jump" href="#main">Open the planner <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="demo-preview preview-schedule">
+      <figcaption>Dispatch notes · 08:45</figcaption>
+      <div class="preview-lanes">
+        <p><time datetime="08:41">08:41</time><span>Musa is out for the day.</span></p>
+        <p><time datetime="08:45">08:45</time><span>The filter won't arrive today.</span></p>
+      </div>
+      <a class="demo-feature-action" href="#dispatch-plan" id="try-disruptions">Run both disruptions <span aria-hidden="true">↓</span></a>
+    </figure>
+  </div>
+</section>
+<main id="main" class="lab-shell lab-stage">
+  <div class="dispatch-layout">
+    <section class="lab-paper dispatch-inputs" aria-labelledby="dispatch-inputs-title">
+      <h2 id="dispatch-inputs-title">What changed?</h2>
+      <fieldset id="disruptions">
+        <legend>Disruptions can happen together</legend>
+        <label><input type="checkbox" value="absence"> Musa is out</label>
+        <label><input type="checkbox" value="urgent"> Urgent electrical call at 09:00</label>
+        <label><input type="checkbox" value="parts"> The filter is delayed</label>
+      </fieldset>
+      <details class="dispatch-rules">
+        <summary>See the scheduling rules</summary>
+        <ul class="lab-list">
+          <li>Maya does electrical and general service. Musa does general service.</li>
+          <li>Each visit occupies one two-hour slot. The filter job can run at 11:00 or later once its part is available.</li>
+          <li>The urgent call needs the 09:00 electrical slot. The planner then fits as many visits as it can and keeps existing appointments where possible.</li>
+        </ul>
+      </details>
+    </section>
+    <section class="lab-paper featured-result dispatch-result" id="dispatch-plan" tabindex="-1">
+      <h2 id="plan-title">Today’s proposed schedule</h2>
+      <p id="change" class="dispatch-summary" role="status"></p>
+      <div id="day-map" aria-label="Proposed schedule timeline"></div>
+      <ol class="dispatch-decisions" id="schedule" aria-label="Visit decisions"></ol>
+      <button id="approve" class="lab-button primary" type="button">Approve plan and draft updates</button>
+      <p id="dispatch-status" role="status"></p>
+      <div id="dispatch-drafts" class="dispatch-drafts" hidden></div>
+    </section>
+  </div>
+  <p class="lab-caption">Browser simulation · Fictional visits and customer updates</p>
+</main>
+<div class="lab-shell"><div class="lab-footer"><span>Fareeha Saif · AI implementation & operations</span><a href="mailto:email@fareehasaif.com">email@fareehasaif.com</a></div></div><nav aria-label="Site information" class="prod-legal"><a href="https://fareehasaif.com/privacy/">Privacy</a> · <a href="https://fareehasaif.com/resume/">Experience</a></nav></body></html>

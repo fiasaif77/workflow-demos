@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The outage goes first. · Fareeha Saif</title>
+
+<meta name="author" content="Fareeha Saif">
+
+
+
+<meta name="theme-color" content="#f5f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151414" media="(prefers-color-scheme: dark)">
+
+<link rel="stylesheet" href="../assets/demo-base.css"><link rel="stylesheet" href="../assets/workbench.css">
+<script type="module" src="../assets/demo-runtime.js"></script>
+<meta name="description" content="Explore synthetic support triage and account-health decisions with evidence and human escalation."><link rel="canonical" href="https://fareehasaif.com/copilot/"><meta property="og:title" content="The outage goes first. · Fareeha Saif"><meta property="og:description" content="Explore synthetic support triage and account-health decisions with evidence and human escalation."><meta property="og:url" content="https://fareehasaif.com/copilot/"><meta property="og:type" content="website"><meta property="og:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1122"><meta property="og:image:height" content="1402"><meta property="og:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The outage goes first. · Fareeha Saif"><meta name="twitter:description" content="Explore synthetic support triage and account-health decisions with evidence and human escalation."><meta name="twitter:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta name="twitter:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../assets/production-inline.css"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/demo-polish.css?v=4">
+<script src="../assets/demo-featured.js" defer></script>
+</head>
+<body class="workbench-page copilot-page demo-page">
+<a class="sr-only demo-skip" href="#main">Skip to main content</a>
+<header class="demo-masthead">
+  <div class="demo-masthead-inner">
+    <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+    <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero compact"><div class="wrap"><div class="hero-intro"><div><p class="eyebrow">Support triage &amp; account health</p><h1>The outage<br><em>goes first.</em></h1><p class="lede">Run a support ticket through triage. See what makes an outage urgent, what the reply is based on, and when a ticket needs escalation.</p><div class="hero-actions"><a class="btn" href="#workbench">Try a ticket ↓</a><a href="#health">Check account health <svg class="external-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a></div></div><figure class="demo-preview preview-ticket">
+      <figcaption>Sample support ticket</figcaption>
+      <p class="ticket-head"><b>P1</b><strong>Exports failing</strong></p><p>The whole team is blocked. <span class="preview-highlight">Move to the front of the queue.</span></p>
+      <a class="demo-feature-action" href="#ticket-result" data-featured-demo>Triage this outage <span aria-hidden="true">↓</span></a>
+    </figure></div><div class="disclosure"><span>Browser simulation · Fictional examples</span></div></div></section>
+
+<section class="tight primary-workbench" id="workbench"><div class="wrap">
+  <div class="demo" data-demo="copilot">
+    <div class="panel">
+      <h3>Incoming ticket</h3>
+      <form autocomplete="off">
+        <label for="copilot-customer">Customer name</label>
+        <input id="copilot-customer" name="customer" type="text" maxlength="80" value="Dana Lee">
+        <label for="copilot-message">Message</label>
+        <textarea id="copilot-message" name="message" rows="7" maxlength="4000" required>Our exports have been failing with a 500 error since this morning. The whole team is blocked and we have a client deadline today. Please help ASAP.</textarea>
+        <div class="row split">
+          <span class="note">Names and messages here are invented.</span>
+          <button class="btn" type="submit">Run the copilot</button>
+        </div>
+      </form>
+      <p class="eyebrow">Try a sample</p>
+      <div class="samples">
+        <button class="chip-btn" type="button" data-sample='{"customer":"Dana Lee","message":"Our exports have been failing with a 500 error since this morning. The whole team is blocked and we have a client deadline today. Please help ASAP."}' data-featured-step="1">Outage, deadline</button>
+        <button class="chip-btn" type="button" data-sample='{"customer":"Marco Ruiz","message":"This is the THIRD time the CRM sync has broken this month. I am tired of this. We are seriously looking at moving to a competitor and want to cancel."}'>Wants to cancel</button>
+        <button class="chip-btn" type="button" data-sample='{"customer":"Priya Nair","message":"Hi, I think I was charged twice on my last invoice. Could you check and refund the extra charge? Thanks!"}'>Double charge</button>
+        <button class="chip-btn" type="button" data-sample='{"customer":"Sam Okafor","message":"I got an email about a login from a country I have never been to. I think my account was hacked. My password is no longer working."}'>Account hacked</button>
+        <button class="chip-btn" type="button" data-sample='{"customer":"Lena Fischer","message":"How do I connect HubSpot CRM to my workspace? I could not find the setting."}'>How-to question</button>
+      </div>
+    </div>
+    <div class="panel featured-result" id="ticket-result" tabindex="-1">
+      <h3>The copilot&rsquo;s work</h3>
+      <div class="empty decision-guide"><p class="eyebrow">Before you run · a guide, not a result</p><h4>See what earns a reply, and what should not.</h4><ol><li><span>01</span><div><strong>Triage</strong><p>Read the issue, urgency and customer mood.</p></div></li><li><span>02</span><div><strong>Ground</strong><p>Check the matched knowledge article behind the draft.</p></div></li><li><span>03</span><div><strong>Escalate</strong><p>Compare a routine request with an account-security report.</p></div></li></ol><div class="starter-actions"><button type="button" class="btn" data-start-current>Run the prepared ticket <svg class="external-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></button><button type="button" class="starter-link" data-start-sample="3">Try the security case <svg class="external-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></div>
+      <div class="out" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <div class="panel" data-eval="copilot">
+    <div class="row split">
+      <div><p class="eyebrow">Evaluation</p><h3>Check the rules, not the marketing</h3></div>
+      <button class="btn small" type="button">Run the checks</button>
+    </div>
+    <p class="note">Run the bundled evaluation cases against this demo engine. These checks test the illustration, not the current production system.</p>
+    <div class="eval-out out" hidden></div>
+  </div>
+</div></section>
+
+<section class="tight" id="health"><div class="wrap">
+  <p class="eyebrow">Part two &middot; Customer success</p>
+  <h2>Account health: who might not renew</h2>
+  <p class="lede">The same copilot, one step earlier. A CSM enters what they know about an account and gets a risk tier, the reasons behind it and one next step from a playbook. What the customer said in words outranks the numbers, missing data is listed instead of guessed, and nothing goes to the customer.</p>
+  <div class="demo" data-demo="health">
+    <div class="panel">
+      <h3>Account signals</h3>
+      <form autocomplete="off">
+        <label for="h-account">Account</label>
+        <input id="h-account" name="account" type="text" maxlength="80" value="Pinecrest Logistics">
+        <div class="settings">
+          <div><label for="h-seats">Seats bought</label><input id="h-seats" name="seats" type="number" min="0" max="100000" value="120" inputmode="numeric"></div>
+          <div><label for="h-active">Seats active</label><input id="h-active" name="activeSeats" type="number" min="0" max="100000" value="70" inputmode="numeric"></div>
+          <div><label for="h-logins">Logins, last 30 days</label><input id="h-logins" name="logins30" type="number" min="0" value="1400" inputmode="numeric"></div>
+          <div><label for="h-prev">Logins, 30 days before</label><input id="h-prev" name="loginsPrev30" type="number" min="0" value="1700" inputmode="numeric"></div>
+          <div><label for="h-tickets">Tickets, last 30 days</label><input id="h-tickets" name="tickets30" type="number" min="0" value="4" inputmode="numeric"></div>
+          <div><label for="h-nps">Latest NPS (0 to 10)</label><input id="h-nps" name="nps" type="number" min="0" max="10" value="7" inputmode="numeric"></div>
+          <div><label for="h-renewal">Days to renewal</label><input id="h-renewal" name="renewalDays" type="number" min="0" value="45" inputmode="numeric"></div>
+        </div>
+        <label class="check"><input name="championLeft" type="checkbox"> The main contact has left</label>
+        <label class="check"><input name="paymentLate" type="checkbox"> The last invoice was paid late</label>
+        <label for="h-note">Note from the last conversation</label>
+        <textarea id="h-note" name="note" rows="3" maxlength="2000">The export still times out on large reports.</textarea>
+        <div class="row split">
+          <span class="note">Accounts here are invented. Leave a field empty if you do not know it.</span>
+          <button class="btn" type="submit">Score the account</button>
+        </div>
+      </form>
+      <p class="eyebrow">Try a sample</p>
+      <div class="samples">
+        <button class="chip-btn" type="button" data-sample='{"account":"Harbor Dental Group","seats":40,"activeSeats":36,"logins30":820,"loginsPrev30":800,"tickets30":1,"nps":9,"renewalDays":200,"championLeft":false,"paymentLate":false,"note":"Thanks for the training last week, the front desk team loves the new reminders."}'>Healthy</button>
+        <button class="chip-btn" type="button" data-sample='{"account":"Pinecrest Logistics","seats":120,"activeSeats":70,"logins30":1400,"loginsPrev30":1700,"tickets30":4,"nps":7,"renewalDays":45,"championLeft":false,"paymentLate":false,"note":"The export still times out on large reports."}'>Slipping</button>
+        <button class="chip-btn" type="button" data-sample='{"account":"Bluefin Studio","seats":15,"activeSeats":5,"logins30":90,"loginsPrev30":260,"tickets30":5,"nps":4,"renewalDays":30,"championLeft":true,"paymentLate":false,"note":"Our new ops lead is evaluating other tools before renewal. Can you do a better price?"}'>Evaluating others</button>
+        <button class="chip-btn" type="button" data-sample='{"account":"Northwind Clinic","seats":"","activeSeats":"","logins30":"","loginsPrev30":"","tickets30":"","nps":"","renewalDays":"","championLeft":false,"paymentLate":false,"note":"We are moving to a competitor at renewal."}'>Only a note</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Risk read</h3>
+      <div class="empty decision-guide"><p class="eyebrow">Before you run · a guide, not a result</p><h4>Turn account signals into a reviewable next step.</h4><ol><li><span>01</span><div><strong>Observe</strong><p>Compare usage, support demand and renewal timing.</p></div></li><li><span>02</span><div><strong>Explain</strong><p>Inspect the reasons and the quoted customer evidence.</p></div></li><li><span>03</span><div><strong>Prioritize</strong><p>See the suggested action, not an unexplained score.</p></div></li></ol><div class="starter-actions"><button type="button" class="btn" data-start-current>Score the prepared account <svg class="external-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></button><button type="button" class="starter-link" data-start-sample="3">Try a note-only account <svg class="external-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></div>
+      <div class="out" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <div class="panel" data-eval="health">
+    <div class="row split">
+      <div><p class="eyebrow">Evaluation</p><h3>Run the account health checks</h3></div>
+      <button class="btn small" type="button">Run the checks</button>
+    </div>
+    <p class="note">Eleven invented accounts with the tier a CSM would expect, including missing data, a note that tries to change the score and a request for a discount.</p>
+    <div class="eval-out out" hidden></div>
+  </div>
+</div></section>
+<section class="tight"><div class="wrap">
+  <div class="panel">
+    <p class="eyebrow">Real vs simulated</p>
+    <dl class="kv">
+      <dt>Real</dt><dd>The workflow: triage, priority rules, a knowledge base lookup, escalation rules that sit outside the model and a draft a person approves. This is how I set up AI in support teams.</dd>
+      <dt>Simulated</dt><dd>The language model step and the help centre. A rules engine and a small invented knowledge base stand in, so results are instant and repeatable. The health score uses hand-set weights, not a model trained on real renewals.</dd>
+      <dt>Privacy</dt><dd>Nothing you type is stored. Card numbers and emails are masked before the ticket text is shown.</dd>
+    </dl>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div><a class="brand" href="../">Fareeha Saif<span>.</span></a><p>AI implementation · Operations · Adoption</p></div><div><a href="mailto:email@fareehasaif.com">email@fareehasaif.com <svg class="external-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a><p>Interactive demonstrations · Synthetic data.</p></div></div></footer>
+<nav aria-label="Site information" class="prod-legal"><a href="https://fareehasaif.com/privacy/">Privacy</a> · <a href="https://fareehasaif.com/resume/">Experience</a></nav></body>
+</html>

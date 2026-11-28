@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ready to roll out? · Fareeha Saif</title>
+
+<meta name="author" content="Fareeha Saif">
+
+
+
+<meta name="theme-color" content="#f5f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151414" media="(prefers-color-scheme: dark)">
+
+<link rel="stylesheet" href="../assets/demo-base.css"><link rel="stylesheet" href="../assets/workbench.css">
+<script type="module" src="../assets/demo-runtime.js"></script>
+<meta name="description" content="Measure a synthetic pilot and explore a practical rollout and adoption playbook."><link rel="canonical" href="https://fareehasaif.com/playbook/"><meta property="og:title" content="Ready to roll out? · Fareeha Saif"><meta property="og:description" content="Measure a synthetic pilot and explore a practical rollout and adoption playbook."><meta property="og:url" content="https://fareehasaif.com/playbook/"><meta property="og:type" content="website"><meta property="og:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1122"><meta property="og:image:height" content="1402"><meta property="og:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ready to roll out? · Fareeha Saif"><meta name="twitter:description" content="Measure a synthetic pilot and explore a practical rollout and adoption playbook."><meta name="twitter:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta name="twitter:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../assets/production-inline.css"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/demo-polish.css?v=4">
+<script src="../assets/demo-featured.js" defer></script>
+</head>
+<body class="workbench-page playbook-page demo-page">
+<a class="sr-only demo-skip" href="#main">Skip to main content</a>
+<header class="demo-masthead">
+  <div class="demo-masthead-inner">
+    <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+    <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero compact"><div class="wrap"><div class="hero-intro"><div><p class="eyebrow">Pilot measurement &amp; adoption</p><h1>Ready to<br><em>roll out?</em></h1><p class="lede">Compare time spent by hand with time spent using AI, including fixes. See whether the pilot saves enough time to roll out.</p><div class="hero-actions"><a class="btn" href="#timer">Test a pilot ↓</a><a href="#learn">Read the rollout guide <svg class="external-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a></div></div><figure class="demo-preview preview-pilot">
+      <figcaption>Sample pilot · before counting corrections</figcaption>
+      <div class="pilot-track"><div><span>By hand</span><strong>11.5 min</strong><meter min="0" max="14" value="11.5" aria-label="Median minutes by hand"></meter></div><div><span>AI run only</span><strong>5 min</strong><meter min="0" max="14" value="5" aria-label="Median AI minutes before corrections"></meter></div></div>
+      <a class="demo-feature-action" href="#pilot-result" data-featured-demo>Count the correction time <span aria-hidden="true">↓</span></a>
+    </figure></div><div class="disclosure"><span>Browser simulation · Fictional examples</span></div></div></section><section class="tight primary-workbench" id="timer"><div class="wrap">
+  <p class="eyebrow">Pilot timer</p>
+  <h2>Did it actually save time?</h2>
+  <p class="lede">Paste the minutes from your timed runs. The timer pairs each correction with its AI run, compares medians and gives the week 4 call. When it saves time, one click prices it in the ROI calculator.</p>
+  <div class="demo" data-demo="measure" data-autorun>
+    <div class="panel">
+      <h3>Your timings</h3>
+      <form autocomplete="off">
+        <label for="m-before">Minutes by hand, one number per run</label>
+        <input id="m-before" name="before" type="text" value="12, 9, 14, 11, 10, 13, 9, 12, 15, 11">
+        <label for="m-after">Minutes with AI, same kind of task</label>
+        <input id="m-after" name="after" type="text" value="5, 4, 6, 7, 4, 5, 6, 4, 5, 8">
+        <label for="m-fix">Minutes fixing each AI run, in the same order (0 if none)</label>
+        <input id="m-fix" name="fix" type="text" value="1, 0, 2, 0, 0, 1, 3, 0, 1, 2">
+        <div class="row split">
+          <span class="note">Commas or spaces between numbers. Up to 50 runs a side.</span>
+          <button class="btn" type="submit">Compare</button>
+        </div>
+      </form>
+      <p class="eyebrow">Try a scenario</p>
+      <div class="samples">
+        <button class="chip-btn" type="button" data-sample='{"before":"12, 9, 14, 11, 10, 13, 9, 12, 15, 11","after":"5, 4, 6, 7, 4, 5, 6, 4, 5, 8","fix":"1, 0, 2, 0, 0, 1, 3, 0, 1, 2"}'>Week 1 pilot</button>
+        <button class="chip-btn" type="button" data-sample='{"before":"12, 9, 14, 11, 10, 13, 9, 12, 15, 11","after":"3, 4, 3, 5, 4, 3, 4, 3, 4, 5","fix":"0, 0, 1, 0, 0, 0, 1, 0, 0, 0"}'>Week 4 check</button>
+        <button class="chip-btn" type="button" data-sample='{"before":"12, 9, 14","after":"5, 4","fix":"1, 0"}'>Too few runs</button>
+        <button class="chip-btn" type="button" data-sample='{"before":"12, 9, 14, 11, 10, 13, 9, 12, 15, 11","after":"4, 5, 4, 6, 5, 4, 5, 6, 4, 5","fix":"6, 5, 7, 4, 6, 8, 5, 6, 7, 5"}' data-featured-step="1">Corrections eat the saving</button>
+        <button class="chip-btn" type="button" data-sample='{"before":"12, 9, 14, 11, 10, 13, 9, 12, 15, 11","after":"9, 11, 10, 12, 10, 11, 13, 10, 12, 11","fix":"3, 2, 4, 2, 3, 2, 3, 3, 2, 4"}'>Slower than by hand</button>
+      </div>
+    </div>
+    <div class="panel featured-result" id="pilot-result" tabindex="-1">
+      <h3>What the timings say</h3>
+      <p class="empty">Comparing&hellip;</p>
+      <div class="out" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="tight primary-workbench" id="learn"><div class="wrap prose">
+  <h2>Who learns first</h2>
+  <p>Training goes in this order because each group sets up the next one. The people who check the output learn before the people who produce it.</p>
+  <ol class="list">
+    <li><span><b>The sponsor and the process owner.</b> They agree what success means, the rule for stopping, and who approves the tool&rsquo;s output. Nothing else starts until this is written down.</span></li>
+    <li><span><b>The reviewers.</b> They set the quality bar. They train on the cases the tool gets wrong in testing, so they know what a bad output looks like before they see one on live work.</span></li>
+    <li><span><b>Two or three champions, week 1.</b> They use it on real work every day, with a person approving every output, and log each correction and why.</span></li>
+    <li><span><b>The wider team, from week 2.</b> Groups of five to eight, led by a champion, working on their own tasks rather than a scripted example.</span></li>
+    <li><span><b>New starters, after week 4.</b> The tool goes into onboarding once the week 4 check passes, not before.</span></li>
+  </ol>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <h2>The first four weeks</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">When</th><th scope="col">What happens</th><th scope="col">Done when</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Week 0</th><td>Time ten runs of the task by hand. Agree the success measure and the stop rule with the sponsor. Write the review checklist.</td><td>Baseline medians written down and signed off.</td></tr>
+      <tr><th scope="row">Week 1</th><td>Champions use the tool on real work. Every output is approved by a person. Every correction goes in a log with its cause.</td><td>Ten timed runs with the tool, and the correction log reviewed.</td></tr>
+      <tr><th scope="row">Weeks 2 and 3</th><td>The team learns in small groups, led by champions. Office hours twice a week. The three most common corrections get fixed in the prompt, the data or the template.</td><td>Most of the team has used it on real work at least three times.</td></tr>
+      <tr><th scope="row">Week 4</th><td>Time ten runs again, the same way as week 0. Compare. Decide: keep, fix or stop.</td><td>The decision is written down with the numbers behind it.</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <h2>What gets measured</h2>
+  <p class="lede">Six measures, taken at week 1 and again at week 4, the same way both times.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Measure</th><th scope="col">How it is taken</th><th scope="col">Week 1</th><th scope="col">Week 4</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Time per task</th><td>Median of ten timed runs, start to finish, corrections included.</td><td>No slower than by hand</td><td>At least 30% faster</td></tr>
+      <tr><th scope="row">Adoption</th><td>Share of eligible tasks done with the tool. Logins do not count.</td><td>Champions use it daily</td><td>60% of eligible tasks</td></tr>
+      <tr><th scope="row">Edit rate</th><td>Share of outputs a person changed before they were used.</td><td>Logged, no target yet</td><td>Falling week on week</td></tr>
+      <tr><th scope="row">Errors caught</th><td>Mistakes the review step stopped before they reached a customer, each with its cause.</td><td>Every one logged</td><td>No cause repeats after its fix</td></tr>
+      <tr><th scope="row">Escalations</th><td>Cases the tool sent to a person, each read to check the reason was right.</td><td>All read</td><td>Reasons right on a sample of ten</td></tr>
+      <tr><th scope="row">Confidence</th><td>One question, 1 to 5: &ldquo;Would you use this output after a quick check?&rdquo;</td><td>Baseline taken</td><td>Higher than week 1</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">These thresholds are examples. The real ones are set with the sponsor in week 0, before anyone sees a result.</p>
+</div></section>
+
+<section class="tight"><div class="wrap prose">
+  <h2>When people stop using it</h2>
+  <p>Ask before you remind. Sit with two people who stopped and watch them do one task. The reason is usually one of four, and each has its own fix.</p>
+  <ul class="list">
+    <li><span><b>It is slower.</b> Fix the step that costs the time, or narrow the tool to the tasks where it is faster.</span></li>
+    <li><span><b>It is wrong too often.</b> The correction log shows where. Change the prompt, the data or the template, then tell people what changed.</span></li>
+    <li><span><b>It lives somewhere else.</b> Put it where the work already happens, not in another tab.</span></li>
+    <li><span><b>Nobody said it was allowed.</b> The manager says, in writing, which tasks it is for and that checking its output is part of the job.</span></li>
+  </ul>
+</div></section>
+
+<section class="tight"><div class="wrap prose">
+  <h2>Timing it the same way twice</h2>
+  <ul class="list">
+    <li><span>The same kind of task and the same mix of people, timed from start to finish.</span></li>
+    <li><span>At least ten runs on each side. A run is left out only when it was interrupted, and the write-up says so.</span></li>
+    <li><span>Correction time counts. An AI draft that takes 4 minutes and needs 6 minutes of fixing is a 10 minute task.</span></li>
+    <li><span>Medians, not averages, so one stuck task does not decide the result.</span></li>
+  </ul>
+</div></section>
+
+
+
+<section class="tight"><div class="wrap">
+  <div class="panel">
+    <p class="eyebrow">Real vs simulated</p>
+    <dl class="kv">
+      <dt>Local processing</dt><dd>Calculations run in this browser. The ROI handoff carries timing numbers in the URL fragment, not a server request. The fragment can remain in your browser history; no client messages or records are included.</dd>
+      <dt>Real</dt><dd>The method: the training order, the four weeks, the six measures and the timing rules. The timer&rsquo;s arithmetic is exact, and its tests run with the rest of the site.</dd>
+      <dt>Simulated</dt><dd>Every timing in the scenarios is invented to show one verdict each. The thresholds in the table are examples, not results from a client.</dd>
+      <dt>Why it matters</dt><dd>A rollout is judged on the team&rsquo;s own work, not on the demo. If the numbers do not move by week 4, stopping is a good result: it costs less than a tool nobody uses.</dd>
+    </dl>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div><a class="brand" href="../">Fareeha Saif<span>.</span></a><p>AI implementation · Operations · Adoption</p></div><div><a href="mailto:email@fareehasaif.com">email@fareehasaif.com <svg class="external-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a><p>Interactive demonstrations · Synthetic data.</p></div></div></footer>
+<nav aria-label="Site information" class="prod-legal"><a href="https://fareehasaif.com/privacy/">Privacy</a> · <a href="https://fareehasaif.com/resume/">Experience</a></nav></body>
+</html>

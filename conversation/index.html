@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One more document. · Fareeha Saif</title><meta name="theme-color" content="#102e28"><meta name="description" content="Try a simulated bilingual conversation and see how a document-collection agent handles a reply, switches to voice, or involves staff."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../assets/production-inline.css"><link rel="stylesheet" href="../assets/production-home.css"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://fareehasaif.com/conversation/">
+<link rel="stylesheet" href="../assets/portfolio-home.css">
+<link rel="stylesheet" href="../assets/conversation-feature.css">
+<script src="../assets/conversation-feature.js" defer></script><meta property="og:title" content="One more document. · Fareeha Saif">
+<meta name="twitter:title" content="One more document. · Fareeha Saif">
+<link rel="stylesheet" href="../assets/demo-polish.css?v=4">
+<script src="../assets/demo-featured.js" defer></script>
+</head><body class="demo-page conversation-page"><a class="sr-only demo-skip" href="#main">Skip to main content</a>
+<header class="demo-masthead">
+  <div class="demo-masthead-inner">
+    <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+    <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+  </div>
+</header>
+<main id="main"><section class="section conversation-section" id="demos"><div class="wrap">
+  <section id="fareeha-conversation-feature" aria-labelledby="fareeha-conversation-title">
+    <div class="feature-heading">
+      <p class="feature-label">Conversational AI in production</p>
+      <h1 id="fareeha-conversation-title">One more<br><em>document.</em></h1>
+      <figure class="demo-preview preview-conversation">
+        <figcaption>Sample client reply</figcaption>
+        <p class="voice-message">Please call me instead.</p>
+        <p class="voice-handoff"><span aria-hidden="true">↳</span> Voice handoff · Vapi simulation</p>
+      <a class="demo-feature-action" href="#outbox-reply" data-featured-demo>Try a call-only reply <span aria-hidden="true">↓</span></a>
+      </figure>
+    </div>
+    <div class="feature-copy">
+      <p><strong>I built an Anthropic-powered agent</strong> that could carry a conversation with clients in English and Spanish. It answered unexpected replies, followed up on missing documents, and brought in staff when a situation needed judgment.</p>
+      <a href="#fareeha-outbox" data-try-conversation>Try a conversation <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section id="fareeha-outbox" aria-labelledby="fareeha-outbox-title" data-outcome="ready">
+    <header class="outbox-heading">
+      <h2 id="fareeha-outbox-title">The <em>reply desk.</em></h2>
+      <p class="simulation">Interactive simulation of a workflow I built for production. No live outreach.</p>
+    </header>
+
+    <fieldset class="case-picker">
+      <legend>Case scenarios</legend>
+      <div class="scenario-options">
+        <label><input type="radio" name="outbox-case" value="missing" checked><span>Missing document</span></label>
+        <label><input type="radio" name="outbox-case" value="duplicate"><span>Already sent</span></label>
+        <label><input type="radio" name="outbox-case" value="optout"><span>Stop texting</span></label>
+        <label><input type="radio" name="outbox-case" value="voice" data-featured-step="1"><span>Call only</span></label>
+        <label><input type="radio" name="outbox-case" value="review"><span>Needs judgment</span></label>
+        <label><input type="radio" name="outbox-case" value="custom"><span>Write a message</span></label>
+      </div>
+    </fieldset>
+
+    <div class="outbox-desk">
+      <article class="inbox-paper" aria-labelledby="outbox-case-title">
+        <header class="paper-header">
+          <p class="eyebrow">Case file</p>
+          <p class="file-reference" data-field="reference">Demo case 207</p>
+        </header>
+        <h3 id="outbox-case-title">Repair invoice</h3>
+        <div class="incoming-message" data-original>
+          <p class="eyebrow">Client text · Original</p>
+          <p data-field="reply" lang="es">¿Dónde puedo mandar la factura de la reparación?</p>
+        </div>
+        <div class="incoming-message" data-composer hidden>
+          <label class="eyebrow" for="fareeha-client-text">Your client text</label>
+          <textarea id="fareeha-client-text" maxlength="500" rows="3" spellcheck="false" aria-describedby="fareeha-client-hint" placeholder="I already sent the invoice yesterday."></textarea>
+          <p class="composer-hint" id="fareeha-client-hint">Use a fictional message in English or Spanish.</p>
+          <p class="custom-intent" data-intent hidden><span>Detected intent</span> <strong data-field="intent"></strong></p>
+          <button class="next-turn" type="button" data-next-turn hidden>Continue conversation <span aria-hidden="true">↗</span></button>
+        </div>
+        <details class="outbox-evidence">
+          <summary>Open case notes</summary>
+          <p class="eyebrow" data-field="evidenceLabel">Document checklist</p>
+          <p data-field="evidence">The case is missing the invoice. No reply for this request appears in the message history.</p>
+        </details>
+        <details class="outbox-evidence conversation" data-conversation hidden>
+          <summary data-field="conversationLabel">Earlier turns</summary>
+          <ol data-turns></ol>
+        </details>
+      </article>
+      <div class="paper-passage" aria-hidden="true"><span>→</span></div>
+      <article class="outgoing-paper featured-result" id="outbox-reply" tabindex="-1" aria-labelledby="outbox-draft-title">
+        <header class="paper-header">
+          <div>
+            <p class="eyebrow" data-field="channel">Outbox · SMS</p>
+            <h3 id="outbox-draft-title" data-field="outboxTitle">The draft</h3>
+          </div>
+          <fieldset class="language-picker">
+            <legend data-field="languageTitle">Draft language</legend>
+            <div>
+              <label><input type="radio" name="outbox-language" value="en"><span>English</span></label>
+              <label><input type="radio" name="outbox-language" value="es" checked><span lang="es">Español</span></label>
+            </div>
+          </fieldset>
+        </header>
+        <blockquote class="outgoing-message" data-field="draft" lang="es">Puedes enviar una foto de la factura por aquí. Gracias.</blockquote>
+        <div class="outbox-result" role="status" aria-live="polite" aria-atomic="true">
+          <p class="postmark" data-field="stamp">Draft</p>
+          <p class="outbox-reason" data-field="reason">Awaiting pre-send checks.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="outbox-footer">
+      <ol class="checks" aria-label="Decision trace">
+        <li data-check="permission"><span>SMS permission</span><strong>Waiting</strong></li>
+        <li data-check="history"><span>SMS history</span><strong>Waiting</strong></li>
+        <li data-check="staff"><span data-field="routeLabel">Staff review</span><strong>Waiting</strong></li>
+      </ol>
+      <button class="run-checks" type="button" data-run data-featured-step="2"><span data-field="runLabel">Run the checks</span> <span aria-hidden="true">↗</span></button>
+    </div>
+  </section>
+
+</div></section></main><nav aria-label="Site information" class="prod-legal"><a href="https://fareehasaif.com/privacy/">Privacy</a> · <a href="https://fareehasaif.com/resume/">Experience</a></nav></body></html>

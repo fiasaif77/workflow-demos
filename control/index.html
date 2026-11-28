@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Before it sends. · Fareeha Saif</title>
+
+<meta name="author" content="Fareeha Saif">
+
+
+
+<meta name="theme-color" content="#f5f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151414" media="(prefers-color-scheme: dark)">
+
+<link rel="stylesheet" href="../assets/demo-base.css"><link rel="stylesheet" href="../assets/workbench.css">
+<script type="module" src="../assets/demo-runtime.js"></script>
+<meta name="description" content="Explore automation safeguards, simulated batch decisions and transparent ROI assumptions."><link rel="canonical" href="https://fareehasaif.com/control/"><meta property="og:title" content="Before it sends. · Fareeha Saif"><meta property="og:description" content="Explore automation safeguards, simulated batch decisions and transparent ROI assumptions."><meta property="og:url" content="https://fareehasaif.com/control/"><meta property="og:type" content="website"><meta property="og:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1122"><meta property="og:image:height" content="1402"><meta property="og:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Before it sends. · Fareeha Saif"><meta name="twitter:description" content="Explore automation safeguards, simulated batch decisions and transparent ROI assumptions."><meta name="twitter:image" content="https://fareehasaif.com/assets/fareeha-desk-share.jpg"><meta name="twitter:image:alt" content="Fareeha Saif seated at a desk beside an open notebook"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="../assets/production-inline.css"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/demo-polish.css?v=4">
+<script src="../assets/demo-featured.js" defer></script>
+</head>
+<body class="workbench-page control-page demo-page">
+<a class="sr-only demo-skip" href="#main">Skip to main content</a>
+<header class="demo-masthead">
+  <div class="demo-masthead-inner">
+    <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+    <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero compact"><div class="wrap"><div class="hero-intro"><div><p class="eyebrow">Release checks &amp; workflow costs</p><h1>Before it<br><em>sends.</em></h1><p class="lede">Change the sending policy and run a batch. See which messages wait, which are held, and what the workflow costs.</p><div class="hero-actions"><a class="btn" href="#workbench">Run the policy lab ↓</a><a href="#roi">Explore the ROI <svg class="external-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a></div></div><figure class="demo-preview preview-policy">
+      <figcaption>Sample policy · 1 send slot left</figcaption>
+      <dl><dt>Outside contact hours</dt><dd>Queued</dd><dt>Already requested</dt><dd>Duplicate held</dd><dt>Daily limit</dt><dd>499 / 500</dd></dl>
+      <a class="demo-feature-action" href="#policy-result" data-featured-demo>Test a nearly full queue <span aria-hidden="true">↓</span></a>
+    </figure></div><div class="disclosure"><span>Browser simulation · Fictional examples</span></div></div></section>
+
+<section class="tight primary-workbench" id="workbench"><div class="wrap">
+  <div class="demo" data-demo="control" data-autorun>
+    <div class="panel">
+      <h3>Policy settings</h3>
+      <form autocomplete="off">
+        <div class="settings">
+          <div><label for="c-cap">Daily send cap</label><input id="c-cap" name="dailyCap" type="number" min="0" max="10000" value="500" inputmode="numeric"></div>
+          <div><label for="c-sent">Already sent today</label><input id="c-sent" name="sentToday" type="number" min="0" max="10000" value="420" inputmode="numeric"></div>
+          <div><label for="c-qs">Quiet hours start</label><input id="c-qs" name="quietStart" type="number" min="0" max="23" value="21" inputmode="numeric"></div>
+          <div><label for="c-qe">Quiet hours end</label><input id="c-qe" name="quietEnd" type="number" min="0" max="23" value="8" inputmode="numeric"></div>
+        </div>
+        <label class="check"><input name="requireApproval" type="checkbox" checked> A person approves each reply before it sends</label>
+        <details class="assume"><summary>Cost assumptions</summary>
+          <div class="settings">
+            <div><label for="c-model">AI step ($ each)</label><input id="c-model" name="modelCost" type="number" min="0" max="10" step="0.001" value="0.002" inputmode="decimal"></div>
+            <div><label for="c-send">Message sent ($ each)</label><input id="c-send" name="sendCost" type="number" min="0" max="10" step="0.001" value="0.01" inputmode="decimal"></div>
+            <div><label for="c-rate">Staff time ($ an hour)</label><input id="c-rate" name="hourlyRate" type="number" min="0" max="1000" step="1" value="30" inputmode="decimal"></div>
+          </div>
+          <p class="note">Set these to your own numbers. The defaults are round figures for the demo, not a provider&rsquo;s price list.</p>
+        </details>
+        <div class="row split">
+          <span class="note">Hours are the contact&rsquo;s local time, 0 to 23.</span>
+          <button class="btn" type="submit">Run the batch</button>
+        </div>
+      </form>
+      <p class="eyebrow">Try a scenario</p>
+      <div class="samples">
+        <button class="chip-btn" type="button" data-sample='{"dailyCap":500,"sentToday":420,"quietStart":21,"quietEnd":8,"requireApproval":true}'>Normal day</button>
+        <button class="chip-btn" type="button" data-sample='{"dailyCap":500,"sentToday":499,"quietStart":21,"quietEnd":8,"requireApproval":false}' data-featured-step="1">Cap almost full</button>
+        <button class="chip-btn" type="button" data-sample='{"dailyCap":500,"sentToday":0,"quietStart":21,"quietEnd":8,"requireApproval":false}'>Approval off</button>
+        <button class="chip-btn" type="button" data-sample='{"dailyCap":500,"sentToday":0,"quietStart":8,"quietEnd":20,"requireApproval":false}'>Quiet all day</button>
+      </div>
+    </div>
+    <div class="panel featured-result" id="policy-result" tabindex="-1">
+      <h3>Decisions for this batch</h3>
+      <p class="empty">Loading the batch&hellip;</p>
+      <div class="out" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <div class="panel" data-eval="control">
+    <div class="row split">
+      <div><p class="eyebrow">Evaluation</p><h3>Check the rules, not the marketing</h3></div>
+      <button class="btn small" type="button">Run the checks</button>
+    </div>
+    <p class="note">Run the bundled evaluation cases against this demo engine. These checks test the illustration, not the current production system.</p>
+    <div class="eval-out out" hidden></div>
+  </div>
+</div></section>
+<section class="tight" id="roi"><div class="wrap">
+  <p class="eyebrow">ROI calculator</p>
+  <h2>Is the agent worth it?</h2>
+  <p class="lede">Hours saved minus the time people spend checking the agent, priced at your rate, minus what the tool costs. Then the part most ROI slides skip: freed time only turns into money when it goes to other work.</p>
+  <div class="demo" data-demo="roi" data-autorun>
+    <div class="panel">
+      <h3>Your numbers</h3>
+      <form autocomplete="off">
+        <div class="settings">
+          <div><label for="r-vol">Tasks a month</label><input id="r-vol" name="volume" type="number" min="0" max="1000000" value="2000" inputmode="numeric"></div>
+          <div><label for="r-man">Minutes each, by hand</label><input id="r-man" name="manualMin" type="number" min="0" max="480" step="0.5" value="6" inputmode="decimal"></div>
+          <div><label for="r-share">Share a person checks (%)</label><input id="r-share" name="reviewShare" type="number" min="0" max="100" value="30" inputmode="numeric"></div>
+          <div><label for="r-rmin">Minutes per check</label><input id="r-rmin" name="reviewMin" type="number" min="0" max="480" step="0.5" value="2" inputmode="decimal"></div>
+          <div><label for="r-rate">Staff time ($ an hour)</label><input id="r-rate" name="hourlyRate" type="number" min="0" max="1000" step="1" value="30" inputmode="decimal"></div>
+          <div><label for="r-tool">Tool cost ($ a month)</label><input id="r-tool" name="toolCost" type="number" min="0" max="1000000" step="1" value="150" inputmode="decimal"></div>
+          <div><label for="r-setup">Build cost ($ once)</label><input id="r-setup" name="setupCost" type="number" min="0" max="10000000" step="1" value="2000" inputmode="decimal"></div>
+          <div><label for="r-reuse">Freed time reused (%)</label><input id="r-reuse" name="reuse" type="number" min="0" max="100" value="50" inputmode="numeric"></div>
+        </div>
+        <div class="row split">
+          <span class="note">Tool cost covers model calls, messages and subscriptions. No timings yet? <a href="../playbook/#timer">Time a pilot</a> and its medians fill in here.</span>
+          <button class="btn" type="submit">Work it out</button>
+        </div>
+      </form>
+      <p class="eyebrow">Try a scenario</p>
+      <div class="samples">
+        <button class="chip-btn" type="button" data-sample='{"volume":2000,"manualMin":6,"reviewShare":30,"reviewMin":2,"reuse":50,"setupCost":2000}'>Inbox triage</button>
+        <button class="chip-btn" type="button" data-sample='{"volume":2000,"manualMin":6,"reviewShare":30,"reviewMin":2,"reuse":0,"setupCost":2000}'>Nobody reuses the time</button>
+        <button class="chip-btn" type="button" data-sample='{"volume":2000,"manualMin":6,"reviewShare":100,"reviewMin":8,"reuse":50,"setupCost":2000}'>Checking every task</button>
+        <button class="chip-btn" type="button" data-sample='{"volume":100,"manualMin":6,"reviewShare":30,"reviewMin":2,"reuse":50,"setupCost":2000}'>Low volume</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>What it is worth</h3>
+      <p class="empty">Working it out&hellip;</p>
+      <div class="out" hidden aria-live="polite"></div>
+    </div>
+  </div>
+</div></section>
+<section class="tight"><div class="wrap">
+  <div class="panel">
+    <p class="eyebrow">Real vs simulated</p>
+    <dl class="kv">
+      <dt>Real</dt><dd>The order of the gates and what each one does. Opt-outs win over everything, a duplicate never sends twice, an upset or legal message always reaches a person, and the cap is checked before a send, never after.</dd>
+      <dt>Simulated</dt><dd>The inbound messages, the contacts and the AI step that labels each message. All eight events are invented. Step timings are simulated and costs use the assumptions you set.</dd>
+      <dt>Cost per task</dt><dd>Cost is counted per event, from the first check to the finished action, including the minutes a person spends. A price per token hides the expensive part.</dd>
+      <dt>ROI</dt><dd>The arithmetic is exact and shown in full. The inputs are yours: the defaults are round figures for the demo, not results from a client. Time saved counts as money only for the share you say is reused.</dd>
+      <dt>Why it matters</dt><dd>The rules live outside the model. A message cannot talk the agent past an opt-out or a quiet hour, because the agent never makes that call.</dd>
+    </dl>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div><a class="brand" href="../">Fareeha Saif<span>.</span></a><p>AI implementation · Operations · Adoption</p></div><div><a href="mailto:email@fareehasaif.com">email@fareehasaif.com <svg class="external-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15 15 5M5 5h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a><p>Interactive demonstrations · Synthetic data.</p></div></div></footer>
+<nav aria-label="Site information" class="prod-legal"><a href="https://fareehasaif.com/privacy/">Privacy</a> · <a href="https://fareehasaif.com/resume/">Experience</a></nav></body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare supplier capacity, deadlines and freight. Split a purchase across suppliers and generate draft orders for review.">
+  <link rel="canonical" href="https://fareehasaif.com/supplier-plan/">
+  <title>The cheapest won’t make Friday. · Fareeha Saif</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Albert+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/demo-polish.css">
+  <link rel="stylesheet" href="../assets/operations-demo.css">
+  <script type="module" src="../assets/operations-demo.js"></script>
+</head>
+<body class="demo-page operations-page" data-workflow="buying">
+  <a class="demo-skip" href="#main">Skip to the demo</a>
+  <header class="demo-masthead">
+    <div class="demo-masthead-inner">
+      <a class="demo-brand" href="../">Fareeha Saif<span>.</span></a>
+      <nav aria-label="Demo navigation"><a href="../#demos"><span aria-hidden="true">←</span> All demos</a></nav>
+    </div>
+  </header>
+  <main class="operations-wrap" id="main">
+    <header class="operations-hero">
+      <div class="operations-intro">
+        <p class="operations-kicker">Purchasing operations</p>
+        <h1>The cheapest<br><em>won’t make Friday.</em></h1>
+        <p class="operations-lede">Three suppliers quote for the same order. Find a way to get 100 totes by the event, with freight included.</p>
+      </div>
+      <form class="source-slip purchase-slip" id="buy-form">
+        <div class="source-meta"><span>Purchase request</span><span>REQ–108</span></div>
+        <div class="notice-title"><strong>100 totes</strong><span class="lot-label">Event stock</span></div>
+        <blockquote>“We need all 100 before set-up. Work out the full price, including freight.”</blockquote>
+        <div class="source-controls">
+          <label>Arrive by
+            <select id="due-date">
+              <option value="0">Thursday</option>
+              <option value="1" selected>Friday</option>
+              <option value="5">Next Tuesday</option>
+            </select>
+          </label>
+          <button class="action-primary" type="submit">Find a buying plan <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+    </header>
+    <section class="buying-bench" aria-labelledby="buying-title">
+      <div class="bench-heading">
+        <h2 id="buying-title">The offers</h2>
+        <p>Arrival, capacity and freight from each quote.</p>
+      </div>
+      <ul class="bid-grid" id="bid-grid"></ul>
+      <section class="buy-plan" id="buy-plan" aria-labelledby="plan-title" hidden>
+        <div class="bench-heading">
+          <div>
+            <p class="operations-kicker">Buying plan</p>
+            <h2 id="plan-title" role="status"></h2>
+          </div>
+          <p id="plan-price"></p>
+        </div>
+        <div id="allocation" class="allocation" role="img" hidden></div>
+        <div class="allocation-caption" id="allocation-caption" hidden></div>
+        <button class="action-primary" id="approve-buy" type="button" hidden>Approve and draft purchase orders <span aria-hidden="true">↗</span></button>
+        <div id="buy-documents" class="buy-documents" aria-live="polite"></div>
+      </section>
+      <noscript><p>Enable JavaScript to run the sample workflow.</p></noscript>
+    </section>
+    <footer class="operations-footer">
+      <p>Browser simulation · Fictional supplier quotes</p>
+      <a href="../batch-hold/">Next demo · Batch recovery <span aria-hidden="true">→</span></a>
+    </footer>
+  </main>
+</body>
+</html>
