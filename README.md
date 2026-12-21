@@ -1,5 +1,9 @@
 # Workflow Demos · Fareeha Saif
 
+**Nine small machines, one annoying job each.** Try them live at [fareehasaif.com/demos](https://fareehasaif.com/demos/), or clone and run them in a minute.
+
+These are the open, runnable side of my work. I build AI agents and automation that run in production; that code belongs to clients and stays private. Here you can see how I think about the hard part: what a system checks, where it stops, and when it hands over to a person.
+
 Nine runnable browser simulations across legal operations, service dispatch, purchasing, finance, support and AI rollout. Each project includes its interface, workflow logic and fictional samples. The decision traces show what the system checks, where it stops and when a person takes over.
 
 | Project | Try this | Live demo |
@@ -28,7 +32,7 @@ Open [localhost:8000](http://localhost:8000). Each demo also has a direct URL us
 
 ## How it works
 
-Each project has its own HTML entry point. `assets/` holds the shared styles and the JavaScript for routing, scheduling, approval and metrics. Samples live in the relevant page or its JavaScript module. The implementations use deterministic rules and calculations. The demos run without a live model, messaging service, database, or backend. The stylesheet links load typefaces from Google Fonts when a network connection is available.
+Each project has its own HTML entry point. `assets/` holds the shared styles and the JavaScript for routing, scheduling, approval and metrics. Samples live in the relevant page or its JavaScript module. The implementations use deterministic rules and calculations, so every run is repeatable and the whole thing works offline: no API keys, database or backend to set up. The stylesheet links load typefaces from Google Fonts when a network connection is available.
 
 Several demos include a **Run evaluation** panel with labeled scenarios. Run the shared checks from the repo root with a current Node.js release or Bun.
 
@@ -40,4 +44,10 @@ bun test
 
 The messaging policy uses a fictional daily cap. Every result comes from simulated inputs.
 
-[Portfolio](https://fareehasaif.com/)
+## Who made this
+
+Fareeha Saif, AI automation specialist based in Abu Dhabi/Dubai, UAE. I build AI agents that handle email, SMS and calls in English and Spanish and bring in a person only for decisions.
+
+- Portfolio and resume: [fareehasaif.com](https://fareehasaif.com/)
+- AI agents you can talk to: [office.fareehasaif.com](https://office.fareehasaif.com/)
+- Email: [email@fareehasaif.com](mailto:email@fareehasaif.com)
