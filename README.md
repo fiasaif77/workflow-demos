@@ -46,7 +46,7 @@ The messaging policy uses a fictional daily cap. Every result comes from simulat
 
 ## Who made this
 
-Fareeha Saif, AI automation specialist based in Abu Dhabi/Dubai, UAE. I build AI agents that handle email, SMS and calls in English and Spanish and bring in a person only for decisions.
+Fareeha Saif, AI automation specialist based in the UAE. I build AI agents that handle email, SMS and calls in English and Spanish and bring in a person only for decisions.
 
 - Portfolio and resume: [fareehasaif.com](https://fareehasaif.com/)
 - AI agents you can talk to: [office.fareehasaif.com](https://office.fareehasaif.com/)
